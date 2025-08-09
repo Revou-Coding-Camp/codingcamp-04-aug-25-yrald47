@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://kit.fontawesome.com/ca7c5f3e3e.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/index.js"></script>
+    <title>A Simple To-Do List Web Application</title>
+</head>
+<body>
+    <div class="app-container">
+        <nav>
+            <div><span class="header">Simple To-Do-List Web Application</span></div>
+        </nav>
+        <main>
+            <section class="status">
+                <div class="all">
+                    <span class="title">All Tasks</span>
+                    <span class="count">0</span>
+                    <span class="icon"><i class="fa-solid fa-list"></i></span>
+                </div>
+                <div class="done">
+                    <span class="title">Done</span>
+                    <span class="count">0</span>
+                    <span class="icon"><i class="fa-solid fa-list-check"></i></span>
+                </div>
+                <div class="pending">
+                    <span class="title">Pending</span>
+                    <span class="count">0</span>
+                    <span class="icon"><i class="fa-solid fa-hourglass-half"></i></span>
+                </div>
+                <div class="progress">
+                    <span class="title">Progress</span>
+                    <span class="icon"><i class="fa-solid fa-percent"></i></span>
+                    <span class="count">0</span>
+                </div>
+            </section>
+            <section class="form">
+                <form action="">
+                    <input name="task" type="text" placeholder="Add task here ...">
+                    <div class="date-group">
+                        <input name="date" type="date" name="" id="">
+                        <div class="form-info">
+                            <small>Blank it if it’s TBD.</small>
+                        </div>
+                    </div>
+                    <button type="submit"><i class="fa-regular fa-calendar-plus"></i></i></button>
+                </form>
+            </section>
+            <section class="action">
+                <input type="text" class="search-input" placeholder="Search tasks...">
+                <div class="filter-group">
+                    <button type="button" class="filter-btn">
+                        <i class="fa-solid fa-filter"></i> Filter
+                    </button>
+                    <div class="filter-dropdown" style="display: none;">
+                        <button type="button" data-filter="all">All</button>
+                        <button type="button" data-filter="done">Done</button>
+                        <button type="button" data-filter="pending">Pending</button>
+                    </div>
+                </div>
+                <button type="button" class="delete-all-btn">
+                    <i class="fa-solid fa-trash"></i> Delete All
+                </button>
+            </section>
+            <section class="to-do-list">
+                <div class="search"></div>
+                <table class="to-do-items">
+                    <thead>
+                        <tr>
+                            <th>Task</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- if no tasks created yet -->
+                        <tr>
+                            <td colspan="4" class="no-data"><span>No tasks found</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <div id="modal-confirm" class="modal-confirm" style="display:none;">
+            <div class="modal-content">
+                <p>Are you sure you want to delete all tasks?</p>
+                <button id="modal-yes">Yes</button>
+                <button id="modal-no">No</button>
+            </div>
+        </div>
+        <div id="modal-delete-task" class="modal-confirm" style="display:none;">
+            <div class="modal-content">
+                <p>Are you sure you want to delete this task?</p>
+                <button id="modal-delete-yes">Yes</button>
+                <button id="modal-delete-no">No</button>
+            </div>
+        </div>
+        <footer>
+            Made with ❤️ by <a href="https://github.com/yrald47" target="_blank"><b>Yudha Restu</b></a>
+        </footer>
+    </div>
+</body>
+</html>
